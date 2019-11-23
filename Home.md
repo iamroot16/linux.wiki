@@ -1,0 +1,4 @@
+Welcome to the linux wiki!
+
+
+https://join.slack.com/t/iamroot16/shared_invite/enQtODM1MDkzMjkyMDAzLWYwNWU4NzQ0NmY5Y2IyZTYxMWRiNjdiNDkxYmViZmFlNDZjMTkyOTkxMjU2NzY5MTY1NTQyZDQ5YmE3YjlmMmE
